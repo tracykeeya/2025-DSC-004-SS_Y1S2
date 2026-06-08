@@ -57,7 +57,14 @@ VALUES
 (127,28000,5000,3000,4000);
 
 SELECT * FROM Finance;
-
+SELECT Students.StudentName,
+       Students.StudentID,
+       Students.Year,
+       Finance.Tuition_Fee
+FROM Students
+JOIN Finance
+ON Students.StudentID = Finance.StudentID
+WHERE Students.Year = 'Y1S1';
 
 ---changing the student name 
 
